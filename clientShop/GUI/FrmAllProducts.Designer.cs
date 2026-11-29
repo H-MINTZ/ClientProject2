@@ -35,7 +35,7 @@
             // dgvAllProducts
             // 
             this.dgvAllProducts.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvAllProducts.Location = new System.Drawing.Point(128, 51);
+            this.dgvAllProducts.Location = new System.Drawing.Point(40, 49);
             this.dgvAllProducts.Name = "dgvAllProducts";
             this.dgvAllProducts.Size = new System.Drawing.Size(525, 343);
             this.dgvAllProducts.TabIndex = 0;
@@ -48,7 +48,7 @@
             this.Controls.Add(this.dgvAllProducts);
             this.Name = "FrmAllProducts";
             this.Text = "FrmProducts";
-            this.Load += new System.EventHandler(this.FrmAllProducts_Load_1);
+            this.Load += new System.EventHandler(this.FrmAllProducts_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllProducts)).EndInit();
             this.ResumeLayout(false);
 
