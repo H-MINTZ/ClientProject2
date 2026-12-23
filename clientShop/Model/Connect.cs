@@ -27,7 +27,7 @@ namespace clientShop.Model
             Client = new HttpClient();
             response = new HttpResponseMessage();
         }
-
+        //פעולות שליפה מכל המחלקות
         public async Task< List<Customers>> GetAllCustomer()
         {
             response = await Client.GetAsync("https://localhost:7180/api/Customers");
@@ -101,7 +101,20 @@ namespace clientShop.Model
             return lstOederDetail;
         }
 
-
+        //פעולות הוספה לכל המחלקות  
+        public async Task AddCustomer(Customers c) //הוספת לקוח
+        {
+            string s = JsonConvert.SerializeObject(c); //הפיכה של אוביקט למידע מסוג ג'יסון - טקסט
+            var content = new StringContent(s, Encoding.UTF8, "application/json");//אריזת כל המידע הנצרך כדי להעבירו לשרת
+            response = await Client.PostAsync("https://localhost:7180/api/Customers", content);
+            if (response.IsSuccessStatusCode)
+            {
+                MessageBox.Show("הלקוח נוסף בהצלחה");
+            }
+            else
+                MessageBox.Show("ההוספה נכשלה");
+            
+        }
 
     }
 

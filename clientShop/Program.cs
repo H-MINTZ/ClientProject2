@@ -18,7 +18,7 @@ namespace clientShop
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FrmAllCustomer());
+            Application.Run(new FrmCustomer());
         }
     }
 }
